@@ -143,10 +143,12 @@ const fadeUpObserver = new IntersectionObserver(
 fadeUpItems.forEach((item) => {
   fadeUpObserver.observe(item);
 });
+
 // お問い合わせフォーム：送信完了メッセージ
 const contactForm = document.getElementById("contact-form");
 const contactThanks = document.getElementById("contact-thanks");
 const hiddenIframe = document.getElementById("hidden_iframe");
+const backToTop = document.getElementById("back-to-top");
 
 if (contactForm && contactThanks && hiddenIframe) {
   let isSubmitted = false;
@@ -163,4 +165,22 @@ if (contactForm && contactThanks && hiddenIframe) {
 
     isSubmitted = false;
   });
+
+  // トップページへ戻る
+  if (backToTop) {
+    backToTop.addEventListener("click", (e) => {
+      e.preventDefault();
+
+      // フォームを初期状態に戻す
+      contactForm.reset();
+      contactForm.style.display = "block";
+      contactThanks.hidden = true;
+
+      // ページの一番上へ戻る
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  }
 }

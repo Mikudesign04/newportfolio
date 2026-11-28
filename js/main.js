@@ -179,7 +179,7 @@ if (contactForm && contactThanks && hiddenIframe) {
       // ページの一番上へ戻る
       window.scrollTo({
         top: 0,
-        behavior: "smooth"
+        behavior: "smooth",
       });
     });
   }

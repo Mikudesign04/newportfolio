@@ -1259,7 +1259,7 @@ footer small {
 .my-history {
   display: grid;
   grid-template-columns: 100px 1fr;
-  width: 90%;
+  width: 95%;
   margin: 0 auto;
   position: relative;
 }
@@ -1305,7 +1305,7 @@ footer small {
   /* 2005年の行のあたりに来るように数値は調整してください */
   top: 350px;
   right: 100px;
-  width: 250px; /* デザインに合わせてサイズ調整してください */
+  width: 200px; /* デザインに合わせてサイズ調整してください */
   z-index: 2;
 }
 .history-img1 img {
@@ -1318,7 +1318,7 @@ footer small {
   /* 2005年の行のあたりに来るように数値は調整してください */
   top: 1150px;
   right: 100px;
-  width: 250px; /* デザインに合わせてサイズ調整してください */
+  width: 200px; /* デザインに合わせてサイズ調整してください */
   z-index: 2;
 }
 .history-img2 img {
@@ -1354,7 +1354,6 @@ footer small {
     flex-direction: column; /* 上下縦並びに変更 */
     align-items: center;
     justify-content: center;
-    padding: 30px;
     position: relative;
     /* 1. 大きいもくもく（テキスト）を一番上 */
   }
